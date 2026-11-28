@@ -49,7 +49,7 @@ const button = document.querySelector('.item-button')
 button.addEventListener('click', ()=>{
     button.classList.add('active');
     setTimeout(()=>{
-        window.location.href = "acceuil.html";
+        window.location.href = "index.html";
         button.classList.remove('active');
     },200)
 })
