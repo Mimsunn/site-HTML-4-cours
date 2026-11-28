@@ -1,0 +1,319 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+* {
+    margin: 0;
+}
+
+main {
+    position: relative;
+    height: auto;
+}
+
+.parallax-bg {
+    position: absolute;
+    top: -30%;
+    left: 0;
+    width: 100%;
+    height: 150%;
+
+    background-image: url("imgs/paysage.webp");
+    background-size: cover;
+    background-position: center;
+
+    z-index: -5;
+    pointer-events: none;
+
+    will-change: transform;
+}
+
+.content {
+    position: relative;
+    z-index: 1;
+}
+
+
+#page-border{
+    width: 99.8%;
+    height: auto;
+
+    display: flex;
+    justify-content: center;
+}
+#page-border-2{
+    height: auto;
+    width: 100%;
+    max-width: 70rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#logo-produits{
+    height: 10rem;
+}
+
+
+.glass{
+    backdrop-filter: blur(7px);
+    border: 1px solid rgb(224, 222, 222);
+    border-radius: 30px;
+    background-color: rgba(255, 255, 255, 0.171);
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+    transition: all 0.5s ease;
+}.glass:hover{
+    transform: scale(0.99);
+}
+.item1{
+    height: 30rem;
+    width: 100%;
+    max-width: 50rem;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#img-phones{
+    height: auto;
+    width: 330%;
+    border-radius: 40px;
+    transition: all 1s ease;
+}
+
+#item-case-phones{
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.274);
+    width: 85%;
+    height: auto;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    border: 1px solid rgba(231, 231, 231, 0.233);
+    overflow: hidden;
+}
+#img-phones.pos2{
+    transform: translateX(-35%);
+}
+#img-phones.pos3{
+    transform: translateX(-69%); 
+}
+
+
+.item-button{
+    height: 2rem;
+    background-color: rgba(15, 14, 14, 0.953);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.8rem;
+    margin: 3rem;
+    width: 10rem;
+    border-radius: 25px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    user-select: none;
+    transition: all 0.5s ease;
+}.item-button:hover{
+    transform: scale(0.95);
+}.item-button.active{
+    transform: scale(0.8);
+    background-color: rgb(71, 86, 150);
+}
+
+.item-produits-recommandes{
+    margin-top: 8rem;
+    height: 60rem;
+    padding: 1rem;
+    width: 100%;
+    max-width: 50rem;
+
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 2rem;
+    
+}
+#ipr-case{
+    background-color: rgba(255, 255, 255, 0.267);
+    height: 95%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    width: 95%;
+    border-radius: 30px;
+    border: 1px solid rgba(146, 145, 145, 0.233);
+    box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.336);
+}
+
+.ipr-elements{
+    background-color: rgba(172, 151, 221, 0.233);
+    height: 45%;
+    width: 45%;
+    margin: 1rem;
+    min-width: 20rem;
+    border-radius: 15px;
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.26);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    
+}
+.ipr-item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 95%;
+    color: black;
+        
+    font-weight: bold;
+}
+#ipr-title{
+    color: white;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.37);
+    font-size: 2rem;
+
+}
+.ipr-images{
+    height: 100%;
+    user-select: none;
+}
+.ipr-item-imgs{
+    height: 60%;
+    transition: all 0.5s ease;
+}.ipr-item-imgs:hover{
+    transform: scale(1.06);
+}
+.ipr-name{
+    font-weight: 300;
+    font-size: 1.3rem;
+    color: white;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.664);
+}
+.ipr-price{
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.664);
+    color: white;
+    font-size: 1.2rem;
+    font-weight: 100;
+}
+
+
+.item-case-edge{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid;
+    height: 30rem;
+    width: 100%;
+    max-width: 50rem;
+    border: 1px solid rgba(255, 255, 255, 0.849);
+    margin-top: 15rem;
+    margin-bottom: 5rem;
+
+}
+
+#img-edge-f{
+    height: 75%;
+    width: auto;
+    border-radius: 25px;
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.329);
+    border: 1px solid rgba(255, 255, 255, 0.849);
+
+}
+.item-edge-e{
+    height: 30rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    margin-bottom: 12rem;
+}
+.iee-1{
+    transform: scale(2);
+    border: 1px solid rgba(255, 255, 255, 0.37);
+
+}
+.ipnn1{
+    transform: scale(0.6);
+}
+
+
+footer{
+    margin-top: 0;
+    background-color: rgba(0, 0, 0, 0.959);
+    height: 12rem;
+    display: flex;
+    justify-content: center;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    zoom: 1.5;
+}
+#footer-in{
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#item-1-footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+#item-2-footer{
+    border-top: 1px solid rgb(189, 188, 188);
+    border-bottom: 1px solid rgb(189, 188, 188);
+    margin: 0.5rem;
+    width: 100%;
+    display: flex;
+}
+#item-3-footer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.6rem;
+}
+#item-footer{
+    border-top: 1px solid ;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 1rem;
+}
+#footer-logo{
+    height: 3rem;
+    filter: invert();
+}
+.item-2-footer-s{
+    height: 5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 50%;
+}
+.footer-l-txt{
+    font-size: 0.55rem;
+    color: rgb(214, 212, 212);
+}
+.footer-l-header{
+    font-size: 0.7rem;
+}
+html, body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+main {
+    height: auto;
+    overflow: hidden;
+}
+
+footer {
+    margin-top: 0;
+    margin-bottom: 0;
+}
